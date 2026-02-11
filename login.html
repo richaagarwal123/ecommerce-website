@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+</head>
+
+<body>
+    <section id="header">
+        <a href="#"><img src="" class="logo" width="30px">Caara</a>
+
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a chref="shop.html">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About us</a></li>
+                <li><a href="contact.html">Contact us</a></li>
+                <li><a class="active" href="login.html"><i class='bx bx-user'></i></a></li>
+                <li id="lg"><a href="#"><i class='bx bx-cart' id="carts"></i></a></li>
+
+
+            </ul>
+        </div>
+        <div id="mobile">
+            <a href="#"><i class='bx bx-cart' height="20px"></i></a>
+            <i id="bar" class="bx bx-menu"></i>
+
+        </div>
+    </section>
+
+    <section id="login">
+        <div class="img">
+            <img src="depositphotos_22619283-stock-photo-shopping-woman.jpg">
+
+
+        </div>
+
+
+
+        <div class="close-login">
+            <div class="form2">
+                <div class="form-btn">
+               
+                    <span onclick="login()">login</span>
+                    <span onclick="register()">register</span>
+                    <hr id="indicator">
+                </div>
+
+                <form id="loginform">
+
+                    <input type="email" name="" class="box" placeholder="enter your email" id="">
+                    <input type="password" name="" class="box" placeholder="enter your password" id="">
+                    <button class="btn">Submit</button>
+                    <a href="">forgot password</a>
+                </form>
+                    
+                <form id="Regisform">
+
+                    <input type="email" name="" class="box" placeholder="enter your username" id="">
+                    <input type="email" name="" class="box" placeholder="enter your email" id="">
+                    <input type="password" name="" class="box" placeholder="enter your password" id="">
+                    <button class="btn">register</button>
+                    
+                    
+                </form>
+                    
+            </div>
+
+        </div>
+
+        <script>
+            var loginform=document.getElementById("loginform");
+            var regisform=document.getElementById("Regisform");
+            var indicator=document.getElementById("indicator");
+
+                function register(){
+                    Regisform.style.transform="translatex(0px)";
+                    loginform.style.transform="translatex(0px)";
+                    indicator.style.transform="translatex(100px)";
+                }
+
+                function login(){
+                    Regisform.style.transform="translatex(300px)";
+                    loginform.style.transform="translatex(300px)";
+                    indicator.style.transform="translatex(0px)";
+                }
+
+            </script>
+
+
+
+    </section>
